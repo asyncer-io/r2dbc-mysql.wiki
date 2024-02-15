@@ -298,6 +298,8 @@ Since 1.1.2
 
 # `autodetectExtensions` / `extendWith`
 
+See also [Extensions](Extensions) page for more information.
+
 ## `autodetectExtensions`
 
 Boolean, `true` or `false`. It controls auto-detect `Extension`s.
