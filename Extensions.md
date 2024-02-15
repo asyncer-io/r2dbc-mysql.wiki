@@ -6,7 +6,9 @@ It is an `Extension` of custom driver behavior for encoding or decoding field da
 
 Add an extending `Codec` of `JSON` field, which is based on [Jackson](https://github.com/FasterXML/jackson).
 
-First, implement a `Codec`, `ParametrizedCodec`, `MassiveCodec` or `MassiveParametrizedCodec`.
+### Implement codec
+
+Firstly, implement a `Codec`, `ParametrizedCodec`, `MassiveCodec` or `MassiveParametrizedCodec`.
 
 - `Codec`: the normal codec
   - Data type is `Class<?>`
@@ -146,7 +148,9 @@ public final class JacksonCodec implements Codec<Object> {
 }
 ```
 
-Second, implement a `CodecRegistrar`.
+### Implement `CodecRegistrar`
+
+Secondly, implement a `CodecRegistrar` for add codecs with correct ordering.
 
 ```java
 // It is just an example of package name and does not represent any company, individual or organization.
@@ -165,8 +169,33 @@ public final class JacksonCodecRegistrar implements CodecRegistrar {
 }
 ```
 
-Finally, create a file in `META-INF/services`, which file name is `io.asyncer.r2dbc.mysql.extension.Extension`, it contains this line:
+### Register extension
+
+There are 2 ways to register the `Extension` to configuration.
+
+#### Discoverable
+
+It can be used for all configuration ways.
+
+Create a file in `META-INF/services`, which file name is `io.asyncer.r2dbc.mysql.extension.Extension`, it contains this line:
 
 ```
 foo.bar.r2dbc.mysql.json.JacksonCodecRegistrar
 ```
+
+It will make the `JacksonCodecRegistrar` discoverable, and the `JacksonCodecRegistrar` will be added automatically if the [autodetectExtensions][/asyncer-io/r2dbc-mysql/wiki/configuration-options#autodetectextensions] is not disabled.
+
+#### Manually
+
+It can only be used by [Programmatic Configuration][/asyncer-io/r2dbc-mysql/wiki/Getting-Started#programmatic-configuration].
+
+```java
+MySqlConnectionConfiguration configuration = MySqlConnectionConfiguration.builder()
+    .host("127.0.0.1")
+    .user("root")
+    .port(3306)
+    .extendWith(new JacksonCodecRegistrar())
+    .build()
+```
+
+This is only needed if user wants to create a special connection and does not want the current extension to affect other connections.
