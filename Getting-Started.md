@@ -1,3 +1,5 @@
+Check out the [Configuration Options](Configuration-Options) page to see about all configuration options.
+
 # URL Discovery
 
 ```java
