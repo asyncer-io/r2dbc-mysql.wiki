@@ -3,6 +3,8 @@ This implementation is not intended to be used directly, but rather to be
 used as the backing implementation for a humane client library to
 delegate to. See [R2DBC Homepage](https://r2dbc.io).
 
+Let's [Getting Started](/asyncer-io/r2dbc-mysql/wiki/getting-started)!
+
 # Our goals
 
 - Based on [R2DBC Spec](https://r2dbc.io/spec/)
