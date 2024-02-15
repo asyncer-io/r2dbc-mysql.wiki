@@ -173,6 +173,8 @@ It can be multi-values in the configuration, usually sorted from higher to lower
 
 Unavailable on Unix Domain Socket.
 
+All values of `TlsVersions` will be a `String` which is case-sensitive.
+
 All available values:
 
 - `TLSv1` / `TlsVersions.TLS1`: Under generic circumstances, MySQL database supports it if database supports SSL
