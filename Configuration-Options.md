@@ -306,11 +306,15 @@ Boolean, `true` or `false`. It controls auto-detect `Extension`s.
 
 Optional, default is `true`.
 
+Since 0.8.2
+
 ## `extendWith`
 
 It is available only in [Programmatic Configuration][getting-started#programmatic-configuration].
 
 Manually add an instance of `Extension` to the connection configuration.
+
+Since 0.8.2
 
 [getting-started#url-discovery]: /asyncer-io/r2dbc-mysql/wiki/Getting-Started#url-discovery
 [getting-started#programmatic-discovery]: /asyncer-io/r2dbc-mysql/wiki/Getting-Started#programmatic-discovery
