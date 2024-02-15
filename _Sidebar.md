@@ -4,3 +4,4 @@
   - [Extensions](extensions)
 - [Usage](usage)
 - [Data Type Mapping](data-type-mapping)
+- [Logging Statements](logging-statements)
