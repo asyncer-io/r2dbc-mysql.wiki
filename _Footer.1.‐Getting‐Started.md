@@ -1,0 +1,1 @@
+Check out the [2. Configuration Options](2.-Configuration-Options) page to see about all configuration options.
