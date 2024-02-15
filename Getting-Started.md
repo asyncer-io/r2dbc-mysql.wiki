@@ -1,4 +1,4 @@
-# URL Connection Factory Discovery
+# URL Discovery
 
 ```java
 // Notice: the query string must be URL encoded
@@ -27,7 +27,7 @@ ConnectionFactory connectionFactory = ConnectionFactories.get("r2dbc:mysql://roo
 Mono<Connection> connectionMono = Mono.from(connectionFactory.create());
 ```
 
-# Programmatic Connection Factory Discovery
+# Programmatic Discovery
 
 ```java
 ConnectionFactoryOptions options = ConnectionFactoryOptions.builder()
