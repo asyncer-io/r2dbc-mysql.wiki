@@ -15,6 +15,6 @@ delegate to. See [R2DBC Homepage](https://r2dbc.io).
 # Not our goal
 
 - Old Java Date/Time API. e.g. `java.sql.Timestamp`, `java.sql.Date`
-- JSON/Geometry/UUID serialization/deserialization. They can be extended by users with `CodecRegistrar`
+- JSON/Geometry/UUID serialization/deserialization. They can be extended by users with [`CodecRegistrar`](/asyncer-io/r2dbc-mysql/wiki/extensions#codecregistrar)
 
 [mysql]: https://www.mysql.com
