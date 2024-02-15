@@ -1,3 +1,5 @@
+Check out the [Configuration Options](/asyncer-io/r2dbc-mysql/wiki/Configuration-Options) page to see about all configuration options.
+
 # URL Discovery
 
 ```java
