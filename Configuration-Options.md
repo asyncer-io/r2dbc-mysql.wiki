@@ -200,7 +200,7 @@ Optional, default is NO-OP function.
 
 Since 0.8.1
 
-# `zeroDateOption`
+# `zeroDate` / `zeroDateOption`
 
 A value of enum `ZeroDateOption`. It considers special handling when MySQL server returning "zero date", i.e. `0000-00-00 00:00:00`.
 
