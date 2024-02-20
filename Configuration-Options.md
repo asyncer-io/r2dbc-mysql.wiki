@@ -90,11 +90,46 @@ Since 0.8.1
 
 # `serverZoneId`
 
+**Deprecated since 1.1.2, use [connectionTimeZone](#connectiontimezone) instead.**
+
 An identifier of `ZoneId`. The time zone of the MySQL server.
 
 Optional, the time zone is queried by default after initializing [sessionVariables](#sessionvariables).
 
 Since 0.8.2
+
+# `preserveInstants`
+
+Optional, default to `true`.
+
+Default to `true` means enable conversion between JVM and [connectionTimeZone](#connectiontimezone) when the driver sends a date time.
+
+Simply put, this will force the driver to send the server a date time in the specified time zone.
+
+Since 1.1.2
+
+# `connectionTimeZone`
+
+A string which can be "LOCAL", "SERVER", or an identifier of time zone. The time zone of the connection.
+
+Optional, default to "SERVER".
+
+Special values:
+
+- `LOCAL`: use the JVM local time zone, recommended for use with [forceConnectionTimeZoneToSession](#forceconnectiontimezonetosession)
+- `SERVER`: the time zone would be queried by default after initializing [sessionVariables](#sessionvariables).
+
+Since 1.1.2
+
+# `forceConnectionTimeZoneToSession`
+
+A boolean, `true` or `false`. Set the session time zone as [connectionTimeZone](#connectiontimezone) when initializing [sessionVariables](#sessionvariables).
+
+Optional, default to `false`. Used only if the [connectionTimeZone](#connectiontimezone) is not `SERVER`.
+
+Simply put, this will force the MySQL server to send the driver a date time in the specified time zone.
+
+Since 1.1.2
 
 # `tcpKeepAlive`
 
