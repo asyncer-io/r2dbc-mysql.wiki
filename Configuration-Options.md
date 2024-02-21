@@ -94,9 +94,11 @@ Since 0.8.1
 
 An identifier of `ZoneId`. The time zone of the MySQL server.
 
-Optional, the time zone is queried by default after initializing [sessionVariables](#sessionvariables).
+Optional.
 
-Since 0.8.2
+Since 0.8.2, the time zone is queried by default after initializing [sessionVariables](#sessionvariables)
+
+Since 1.1.2, default to use JVM local time zone by default
 
 # `preserveInstants`
 
@@ -112,7 +114,7 @@ Since 1.1.2
 
 A string which can be "LOCAL", "SERVER", or an identifier of time zone. The time zone of the connection.
 
-Optional, default to "SERVER".
+Optional, default to "LOCAL".
 
 Special values:
 
