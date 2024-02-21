@@ -86,11 +86,17 @@ Others: [`BitSet`][java-BitSet-ref], `byte[]`
 
 Specials: [`Boolean`][java-Boolean-ref] if it is `BIT(1)`
 
-# DATETIME / TIMESTAMP
+# DATETIME
 
 Default: [`LocalDateTime`][java-LocalDateTime-ref]
 
 Others: [`ZonedDateTime`][java-ZonedDateTime-ref], [`OffsetDateTime`][java-OffsetDateTime-ref], [`Instant`][java-Instant-ref]
+
+# TIMESTAMP
+
+Default: [`ZonedDateTime`][java-ZonedDateTime-ref]
+
+Others: [`LocalDateTime`][java-LocalDateTime-ref], [`OffsetDateTime`][java-OffsetDateTime-ref], [`Instant`][java-Instant-ref]
 
 # DATE
 
