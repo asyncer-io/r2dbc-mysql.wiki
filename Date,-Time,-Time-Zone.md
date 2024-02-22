@@ -2,7 +2,7 @@
 
 - [`preserveInstants`](/asyncer-io/r2dbc-mysql/wiki/configuration-options#preserveInstants)
 - [`connectionTimeZone`](/asyncer-io/r2dbc-mysql/wiki/configuration-options#connectionTimeZone)
-- [`forceConnectionTimeZoneToSession `](/asyncer-io/r2dbc-mysql/wiki/configuration-options#forceConnectionTimeZoneToSession)
+- [`forceConnectionTimeZoneToSession`](/asyncer-io/r2dbc-mysql/wiki/configuration-options#forceConnectionTimeZoneToSession)
 
 These options will affect how the driver uses time zones, and their impact should be the same as `mysql-connector-j`.
 
