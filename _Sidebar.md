@@ -4,4 +4,5 @@
   - [Extensions](extensions)
 - [Usage](usage)
 - [Data Type Mapping](data-type-mapping)
+- [Date, Time, Time Zone](Date,-Time,-Time-Zone)
 - [Logging Statements](logging-statements)
