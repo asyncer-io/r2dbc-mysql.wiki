@@ -12,7 +12,7 @@ See also https://dev.mysql.com/blog-archive/support-for-date-time-types-in-conne
 
 ## Instant values
 
-They will be affected by [preserveInstants](/asyncer-io/r2dbc-mysql/wiki/configuration-options#preserveInstants)
+They will be affected by [preserveInstants](/asyncer-io/r2dbc-mysql/wiki/configuration-options#preserveInstants) and [connectionTimeZone](/asyncer-io/r2dbc-mysql/wiki/configuration-options#connectionTimeZone).
 
 - `java.time.ZonedDateTime`
 - `java.time.OffsetDateTime`
