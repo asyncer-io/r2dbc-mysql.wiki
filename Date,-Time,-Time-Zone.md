@@ -37,7 +37,7 @@ They are not affected by time zones.
    - Driver send "zoned" date times with connection time zone
    - All "local" date times (e.g. `LocalDateTime`) time zone will not be converted
 2. Since 1.0.4, change `DATETIME`/`TIMESTAMP` default mapping to `ZonedDateTime`
-3. Since 1.1.2, considering various factors and the impact of feedback on version 1.0.4, we finally made adjustments to make it consistent with JDBC performance
+3. Since 1.1.2, considering various factors and the impact of feedback on version 1.0.4, we finally made adjustments to make behavior as same as JDBC
    - Add `preserveInstants`, `forceConnectionTimeZoneToSession`, and `connectionTimeZone`
    - Default `connectionTimeZone` to "LOCAL", which means driver will use JVM local time zone by default
    - `OffsetTime` will no longer be affected by time zone
