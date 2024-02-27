@@ -42,4 +42,4 @@ They are not affected by time zones.
    - Default `connectionTimeZone` to "LOCAL", which means driver will use JVM local time zone by default
    - `OffsetTime` will no longer be affected by time zone
    - Default `DATETIME` to `LocalDateTime`, `TIMESTAMP` to `ZonedDateTime`
-      - In JDBC, it should be `java.sql.Timestamp` by default, but we avoid to use old date time types
+      - In JDBC, `TIMESTAMP` should be `java.sql.Timestamp` by default, but we avoid to use old date time types
