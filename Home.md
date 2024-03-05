@@ -19,4 +19,17 @@ Let's [Getting Started](/asyncer-io/r2dbc-mysql/wiki/getting-started)!
 - Old Java Date/Time API. e.g. `java.sql.Timestamp`, `java.sql.Date`
 - JSON/Geometry/UUID serialization/deserialization. They can be extended by users with [`CodecRegistrar`](/asyncer-io/r2dbc-mysql/wiki/extensions#codecregistrar)
 
+# Version increment rules
+
+- Major: Increment for big bang changes, like:
+   - `r2dbc-spi:1.0.0` -&gt; `r2dbc-spi:2.0.0`
+   - A major refactoring of the overall project
+- Minor: Increment when resolved all known bugs or for relatively big changes, like:
+   - `r2dbc-spi:1.0.0` -&gt; `r2dbc-spi:1.1.0`
+   - Meant a lot of changes and a lot of bugs fixed
+- Patch: Increment for everything else
+   - Some bug fixed
+   - Small features
+   - Never change the `r2dbc-spi` version between this and the previous version
+
 [mysql]: https://www.mysql.com
