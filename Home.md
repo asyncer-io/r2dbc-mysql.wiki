@@ -30,6 +30,7 @@ Let's [Getting Started](/asyncer-io/r2dbc-mysql/wiki/getting-started)!
 - Patch: Increment for everything else
    - Some bug fixed
    - Small features
+   - It should not cause incompatibility to users who are using the `r2dbc-spi`, unless the original usage does not comply with the [r2dbc spec](https://r2dbc.io/spec/1.0.0.RELEASE/spec/html/), or it is an incorrect usage
    - Never change the `r2dbc-spi` version between this and the previous version
 
 [mysql]: https://www.mysql.com
