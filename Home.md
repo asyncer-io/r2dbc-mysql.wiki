@@ -24,6 +24,7 @@ Let's [Getting Started](/asyncer-io/r2dbc-mysql/wiki/getting-started)!
 - Major: Increment for big bang changes, like:
    - `r2dbc-spi:1.0.0` -&gt; `r2dbc-spi:2.0.0`
    - A major refactoring of the overall project
+   - Requires Java 8 -&gt; requires java 17
 - Minor: Increment when resolved all known bugs or for relatively big changes, like:
    - `r2dbc-spi:1.0.0` -&gt; `r2dbc-spi:1.1.0`
    - Meant a lot of changes and a lot of bugs fixed
