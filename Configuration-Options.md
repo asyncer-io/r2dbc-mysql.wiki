@@ -335,11 +335,6 @@ Optional, default is `null` which means use default global `TcpResources.get()`.
 
 Since 1.1.2
 
-# `tinyInt1isBit`
-A configuration option to treat TINYINT(1), BIT(1) as boolean. This setting is relevant when interacting with MySQL databases, as MySQL has a specific behavior where TINYINT(1) is often used to represent boolean values. By enabling this option, the driver will interpret TINYINT(1), BIT(1) columns as boolean value.
-
-Since 1.3.0
-
 # `autodetectExtensions` / `extendWith`
 
 See also [Extensions][extensions] page for more information.
