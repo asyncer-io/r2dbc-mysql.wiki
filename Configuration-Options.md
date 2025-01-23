@@ -335,6 +335,15 @@ Optional, default is `null` which means use default global `TcpResources.get()`.
 
 Since 1.1.2
 
+# `resolver`
+It is available only in [Programmatic Configuration][getting-started#programmatic-configuration].
+
+Sets the `io.netty.resolver.AddressResolverGroup` for resolving host addresses.
+This can be used to customize the DNS resolution mechanism, which is particularly useful in environments
+with specific DNS configuration needs or where a custom DNS resolver is required.
+
+Since 1.2.0
+
 # `metrics`
 Enable metrics to be collected and registered in Micrometer's globalRegistry
 with `reactor.netty.tcp.TcpClient#metrics(boolean)`. 
