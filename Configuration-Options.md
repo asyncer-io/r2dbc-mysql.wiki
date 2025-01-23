@@ -335,6 +335,16 @@ Optional, default is `null` which means use default global `TcpResources.get()`.
 
 Since 1.1.2
 
+# `metrics`
+Enable metrics to be collected and registered in Micrometer's globalRegistry
+with `reactor.netty.tcp.TcpClient#metrics(boolean)`. 
+
+Optional, default is `false`.
+
+Note: It is required to add `io.micrometer.micrometer-core` dependency to classpath.
+
+Since 1.3.2
+
 # `autodetectExtensions` / `extendWith`
 
 See also [Extensions][extensions] page for more information.
