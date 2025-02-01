@@ -354,6 +354,16 @@ Note: It is required to add `io.micrometer.micrometer-core` dependency to classp
 
 Since 1.3.2
 
+# `tinyInt1isBit`
+
+Option to whether the driver should interpret MySQL's `TINYINT(1)` as a `BIT` type.
+When enabled, `TINYINT(1)` columns (both `SIGNED` and `UNSIGNED`) will be treated as
+`BIT`. 
+
+Optional, default is `false`.
+
+Since 1.4.0
+
 # `autodetectExtensions` / `extendWith`
 
 See also [Extensions][extensions] page for more information.
