@@ -361,7 +361,7 @@ When enabled, `TINYINT(1)` columns will be treated as BIT.
 
 Optional, default is `true`.
 
-Note: Only *singed* `TINYINT(1)` columns can be treated as BIT or Boolean.
+Note: Only *signed* `TINYINT(1)` columns can be treated as BIT or Boolean.
 
 Ref: https://bugs.mysql.com/bug.php?id=100309
 
